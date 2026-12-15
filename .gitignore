@@ -12,3 +12,6 @@ vitest-results.json
 .zcode/
 .codebuddy/
 generated-images/
+
+# 本地部署产物
+ACCESS.txt
