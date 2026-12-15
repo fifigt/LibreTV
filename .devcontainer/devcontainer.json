@@ -6,7 +6,8 @@
   "portsAttributes": {
     "8080": {
       "label": "LibreTV 影视站",
-      "onAutoForward": "notify"
+      "onAutoForward": "openPreview",
+      "protocol": "https"
     }
   },
   "customizations": {
